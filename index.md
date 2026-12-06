@@ -1,6 +1,6 @@
 # This will be my home page.
 
-Welcome to my digital history project. 
+Welcome to my digital hifstory project. 
 
 The HBC's early modern account books are *relational databases*, or series of linked tables.
 
